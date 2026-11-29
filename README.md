@@ -6,3 +6,5 @@ Install VS Code
 Install Python Extension
 
 Load all files
+
+Supports Linux, MacOS 25 or later, Windows 10 or later
