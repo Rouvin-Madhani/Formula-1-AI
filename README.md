@@ -1,5 +1,8 @@
 # Formula-1-AI
 AI chatbot that tells client about f1 races from 2018 onwards
+
 Install VS Code
+
 Install Python Extension
+
 Load all files
