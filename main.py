@@ -14,10 +14,8 @@ round_num = int(input("Enter round number (e.g. 1): "))
 session_type = input(
     "Enter session type (R, Q, FP1, FP2, FP3, S, SQ): ").strip().upper()
 
-session = fastf1.get_session(year, round_num, session_type)
+session = fastf1.get_session(year, round_num, session_type, laps)
 
-# Only load session metadata and results, not lap timing data.
-# This avoids FastF1 lap accuracy validation issues in some sessions.
-session.load(laps=False)
+session.load(laps=True)
 
-print(session.results[['Abbreviation', 'TeamName', 'Position']])
+print(session.results[['Abbreviation','laps','TeamName', 'Position']])
