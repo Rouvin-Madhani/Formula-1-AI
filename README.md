@@ -8,3 +8,5 @@ Supports Linux, MacOS 25 or later, Windows 10 or later
 2. Install Python Extension
 
 3. Install FastF1 python package
+
+4. Run ui_main_run.py
